@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { FormulaireContactComponent } from './formulaire-contact/formulaire-contact';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [FormulaireContactComponent],
+  template: `
+    <h1>Exercice 2 - Data Binding</h1>
+    <app-formulaire-contact></app-formulaire-contact>
+  `
 })
-export class App {
-  protected readonly title = signal('Exercice2');
-}
+export class App { }
